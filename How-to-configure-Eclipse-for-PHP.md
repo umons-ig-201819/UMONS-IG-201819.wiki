@@ -1,0 +1,13 @@
+1. Download [Eclipse IDE for PHP](https://www.eclipse.org/downloads/packages/release/2018-12/r/eclipse-ide-php-developers)
+2. Extract and run eclipse (.exe under Windows)
+3. Follow theses step-by-step pictures:
+![](http://www.it-umons.be/images/step-01.png)
+![](http://www.it-umons.be/images/step-02.png)
+![](http://www.it-umons.be/images/step-03.png)
+![](http://www.it-umons.be/images/step-04.png)
+![](http://www.it-umons.be/images/step-05.png)
+![](http://www.it-umons.be/images/step-06.png)
+![](http://www.it-umons.be/images/step-07.png)
+![](http://www.it-umons.be/images/step-08.png)
+![](http://www.it-umons.be/images/step-09.png)
+![](http://www.it-umons.be/images/step-10.png)
